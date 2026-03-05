@@ -1,0 +1,23 @@
+{
+  "name": "md5",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "measure:bundles": "node scripts/measure-bundles.mjs"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "blueimp-md5": "^2.19.0",
+    "crypto-js": "^4.2.0",
+    "hash-wasm": "^4.12.0",
+    "js-md5": "^0.8.3",
+    "md5": "^2.3.0",
+    "spark-md5": "^3.0.2"
+  }
+}

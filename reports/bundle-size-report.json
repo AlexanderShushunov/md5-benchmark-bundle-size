@@ -1,0 +1,51 @@
+[
+  {
+    "variant": "baseline",
+    "rawJsBytes": 1681,
+    "gzipJsBytes": 830,
+    "additionalRawJsBytes": 0,
+    "additionalGzipJsBytes": 0
+  },
+  {
+    "variant": "md5",
+    "rawJsBytes": 7295,
+    "gzipJsBytes": 3130,
+    "additionalRawJsBytes": 5614,
+    "additionalGzipJsBytes": 2300
+  },
+  {
+    "variant": "crypto-js",
+    "rawJsBytes": 9971,
+    "gzipJsBytes": 3998,
+    "additionalRawJsBytes": 8290,
+    "additionalGzipJsBytes": 3168
+  },
+  {
+    "variant": "blueimp-md5",
+    "rawJsBytes": 5626,
+    "gzipJsBytes": 2487,
+    "additionalRawJsBytes": 3945,
+    "additionalGzipJsBytes": 1657
+  },
+  {
+    "variant": "spark-md5",
+    "rawJsBytes": 10017,
+    "gzipJsBytes": 3400,
+    "additionalRawJsBytes": 8336,
+    "additionalGzipJsBytes": 2570
+  },
+  {
+    "variant": "hash-wasm",
+    "rawJsBytes": 12027,
+    "gzipJsBytes": 5622,
+    "additionalRawJsBytes": 10346,
+    "additionalGzipJsBytes": 4792
+  },
+  {
+    "variant": "js-md5",
+    "rawJsBytes": 12708,
+    "gzipJsBytes": 4557,
+    "additionalRawJsBytes": 11027,
+    "additionalGzipJsBytes": 3727
+  }
+]
